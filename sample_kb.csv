@@ -1,0 +1,6 @@
+incident_id,incident_title,incident_description,root_cause,resolution,incident_severity,service_impact,source_file,added_at
+1,PODX BMB OO CC Events Outage,PODX BMB OO CC Events outage impacting payment service,Database connection failure,Restart affected PODX pods and verify database connectivity,S1,Payment service outage,sample_rca_kb.csv,2025-02-01 10:00:00
+2,PODY CC Events Delay,PODY CC Events delay in transaction processing,Message broker queue overload,Restart message broker and clear stuck queues,S2,Partial transaction delays,sample_rca_kb.csv,2025-02-02 09:30:00
+3,Auth Service Error,Authentication service error in gateway region X,Session store corruption,Clear session store and redeploy authentication container,S1,Customer login unavailable,sample_rca_kb.csv,2025-02-03 14:20:00
+4,High CPU in Reporting,High CPU usage in reporting microservice cluster,Poorly optimized SQL queries,Scale up CPU resources and optimize long-running SQL queries,S3,Slow reporting API responses,sample_rca_kb.csv,2025-02-04 08:45:00
+5,SMTP Service Timeout,SMTP server connection timeout in notification service,Firewall blocking SMTP port,Restart SMTP service and verify firewall rules,S2,Email notifications failing,sample_rca_kb.csv,2025-02-05 16:15:00
